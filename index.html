@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Smart Solar Dryer App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Login Page -->
+<div class="container" id="loginPage">
+  <h2 style="color:#4CAF50">🌿 Login</h2>
+  <input type="text" id="username" placeholder="Username" required />
+  <input type="password" id="password" placeholder="Password" required />
+  <button onclick="login()">Login</button>
+</div>
+
+<!-- Home Page -->
+<div class="container" id="homePage" style="display:none">
+  <div class="profile-icon">
+    <img src="solar2drgenix.png" alt="Smart Dryer Logo" />
+  </div>
+  <h3 style="color: #333; margin-top: 20px;">Smart Solar Dryer App</h3>
+  <button onclick="goToDashboard()">Get Started</button>
+</div>
+
+<!-- Dashboard Page -->
+<div class="dashboard" id="dashboardPage" style="display:none">
+  <div class="top-bar">
+    <span class="menu-icon" onclick="toggleSidebar()">☰</span>
+    <div class="datetime" id="datetime">--</div>
+  </div>
+
+  <!-- Sunny Weather Info -->
+  <div class="sunny-section">
+    <img src="dashboard image.png" alt="Sun Icon" />
+    <span class="sunny-label">Sunny 32°C</span>
+  </div>
+
+  <div class="buttons">
+    <div class="feature-button" onclick="showTemp()">🌡️ Temperature</div>
+    <div class="feature-button" onclick="showHumidity()">💧 Humidity</div>
+    <div class="feature-button" onclick="showBattery()">🔋 Battery</div>
+    <div class="feature-button" onclick="toggleFan()">🔄 Fan Control</div>
+  </div>
+
+  <div class="info-box" id="tempBox">Herbs: 40%<br>Vegetables: 50%<br>Leaves: 55%</div>
+  <div class="info-box" id="humidityBox">Current Humidity: 39%</div>
+  <div class="info-box" id="batteryBox">Battery Level: 🔋 85%</div>
+  <div class="info-box" id="fanBox">Fan is currently: <span id="fanStatus">ON</span></div>
+</div>
+
+<!-- Sidebar Menu -->
+<div class="sidebar" id="sidebarMenu">
+  <h4>Menu</h4>
+  <button onclick="alert('Live Status Coming Soon!')">📡 Live Status</button>
+  <button onclick="alert('Product list: Herbs, Vegetables, Leaves')">📦 Products</button>
+  <button onclick="alert('Total Quantity Status: All OK')">📊 Quantity</button>
+  <button onclick="alert('Alert: Low humidity in Zone 3!')">⚠️ Alerts</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
